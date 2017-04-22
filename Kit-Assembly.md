@@ -1,5 +1,3 @@
-# Kit Assembly
-
 If you ordered the [PiProg Kit](https://www.tindie.com/products/makerhq/piprog-raspberry-pi-eeprom-and-icsp-programmer/) then it will need to be assembled. This page describes the process.
 
 ## Bill of Materials
